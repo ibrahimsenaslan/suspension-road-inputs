@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use these road inputs, please cite the paper below."
+title: "Road inputs for vehicle suspension simulations"
+type: dataset
+license: MIT
+authors:
+  - family-names: "Şenaslan"
+    given-names: "İbrahim"
+    orcid: "https://orcid.org/0000-0002-8789-489X"
+preferred-citation:
+  type: article
+  title: "Adaptive control for vehicle model using velocity PID and fuzzy-based delayed resonator for enhanced suspension performance"
+  authors:
+    - family-names: "Şenaslan"
+      given-names: "İbrahim"
+      orcid: "https://orcid.org/0000-0002-8789-489X"
+    - family-names: "Bilgiç"
+      given-names: "Boğaç"
+      orcid: "https://orcid.org/0000-0003-1156-8841"
+  journal: "International Journal of Crashworthiness"
+  year: 2026
+  doi: "10.1080/13588265.2026.2716497"
