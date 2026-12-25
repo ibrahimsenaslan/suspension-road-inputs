@@ -53,7 +53,7 @@ t, x0 = np.loadtxt("data/iso8608_road_profile.csv", delimiter=",", skiprows=1, u
 
 The profile is a sum of harmonics with random phases:
 
-$$h(x)=\sum_i A_i\cos(2\pi n_i x+\varphi_i),\qquad A_i=\sqrt{\Delta n}\;2^k\,10^{-3}\,\frac{n_0}{n_i},\qquad n_0=0.1\ \text{cycles/m}$$
+$$h(x)=\sum_i A_i\cos(2\pi n_i x+\varphi_i),\qquad A_i=\sqrt{\Delta n}\cdot 2^k\cdot 10^{-3}\cdot\frac{n_0}{n_i},\qquad n_0=0.1\ \text{cycles/m}$$
 
 | Time | Part | k | Gd(n0) |
 |---|---|---|---|
