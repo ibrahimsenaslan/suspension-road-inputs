@@ -12,6 +12,8 @@ These are the ISO road, step and bump inputs used in the following paper:
 
 If you use these inputs in your work, please cite this paper.
 
+The dataset is archived on Zenodo: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25680055.svg)](https://doi.org/10.5281/zenodo.25680055)
+
 ## Files
 
 | File | Content |
