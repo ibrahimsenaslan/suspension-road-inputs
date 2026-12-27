@@ -1,4 +1,4 @@
-# Road inputs for vehicle suspension simulations
+# ISO 8608 road profile data for quarter-car suspension simulation (MATLAB, Simulink, CSV)
 
 ISO 8608 road profile, step input and double-bump input for quarter-, half- and full-vehicle simulations, as CSV data and MATLAB functions.
 
