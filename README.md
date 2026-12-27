@@ -8,7 +8,7 @@ ISO 8608 road profile, step input and double-bump input for quarter-, half- and 
 
 These are the ISO road, step and bump inputs used in the following paper:
 
-> İ. Şenaslan and B. Bilgiç, "Adaptive control for vehicle model using velocity PID and fuzzy-based delayed resonator for enhanced suspension performance," *International Journal of Crashworthiness*, 2026. https://doi.org/10.1080/13588265.2026.2716497
+> İ. Şenaslan and B. Bilgiç, "Adaptive control for vehicle model using velocity PID and fuzzy-based delayed resonator for enhanced suspension performance," *International Journal of Crashworthiness*, vol. 31, no. 5, pp. 562–572, 2026. https://doi.org/10.1080/13588265.2026.2716497
 
 If you use these inputs in your work, please cite this paper.
 
