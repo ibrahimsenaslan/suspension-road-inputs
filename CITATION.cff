@@ -3,6 +3,8 @@ message: "If you use these road inputs, please cite the paper below."
 title: "Road inputs for vehicle suspension simulations"
 type: dataset
 license: MIT
+doi: 10.5281/zenodo.25680055
+version: 1.0.0
 authors:
   - family-names: "Şenaslan"
     given-names: "İbrahim"
