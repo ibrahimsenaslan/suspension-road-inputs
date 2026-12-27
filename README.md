@@ -61,6 +61,8 @@ $$h(x)=\sum_i A_i\cos(2\pi n_i x+\varphi_i),\qquad A_i=\sqrt{\Delta n}\cdot 2^k\
 | 10–20 s | B-C | 4 | 128 × 10⁻⁶ m³ |
 | 20–30 s | C-D | 5 | 512 × 10⁻⁶ m³ |
 
+The method follows Agostinacchio et al. (2014), https://doi.org/10.1007/s12544-013-0127-8. The original profile was generated with a MATLAB script of this method shared on MATLAB Central. The random seed was not stored, so the CSV file is the only exact record of the road used in the paper.
+
 Each part is 250 m long, sampled every 0.1 m, at a vehicle speed of 25 m/s (90 km/h). The time step is 30/7499 ≈ 0.0040 s.
 
 Notes:
